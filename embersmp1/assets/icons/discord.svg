@@ -1,0 +1,5 @@
+<!-- Simple Discord-like placeholder icon -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <rect width="24" height="24" rx="4" fill="#2C2F33"/>
+  <path d="M7.5 9.5c.8 0 1.4.7 1.4 1.5S8.3 12.5 7.5 12.5 6.1 11.8 6.1 11 6.7 9.5 7.5 9.5zM16.5 9.5c.8 0 1.4.7 1.4 1.5s-.6 1.5-1.4 1.5-1.4-.7-1.4-1.5.7-1.5 1.4-1.5z" fill="#7289DA"/>
+</svg>

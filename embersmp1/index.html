@@ -1,0 +1,395 @@
+```html name=embersmp/index.html
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EMBERSMP — سرور Minecraft Survival</title>
+
+  <!-- Vazirmatn from Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">رفتن به محتوا</a>
+
+  <!-- Background layers -->
+  <div class="bg">
+    <div class="grid"></div>
+    <div class="particles" aria-hidden="true"></div>
+    <div class="glow glow-left" aria-hidden="true"></div>
+    <div class="glow glow-right" aria-hidden="true"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" role="banner" id="navbar">
+    <div class="container">
+      <div class="nav-left">
+        <button class="nav-toggle" aria-label="باز کردن منوی اصلی" aria-expanded="false">
+          <span class="hamburger"></span>
+        </button>
+        <a href="#" class="logo" aria-label="EMBERSMP">
+          <span class="logo-emoji" aria-hidden="true">🔥</span>
+          <span class="logo-text">EMBERSMP</span>
+        </a>
+      </div>
+
+      <nav class="nav" role="navigation" aria-label="منوی اصلی">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link">خانه</a></li>
+          <li><a href="#about" class="nav-link">درباره سرور</a></li>
+          <li><a href="#features" class="nav-link">امکانات</a></li>
+          <li><a href="#rules" class="nav-link">قوانین</a></li>
+          <li><a href="#news" class="nav-link">اخبار</a></li>
+          <li><a href="#gallery" class="nav-link">گالری</a></li>
+          <li><a href="#faq" class="nav-link">سوالات متداول</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <div class="server-status" aria-hidden="false" title="وضعیت سرور">
+          <span class="status-dot online" aria-hidden="true"></span>
+          <span class="status-text">آنلاین</span>
+        </div>
+        <a class="btn btn-primary" href="#howto">ورود به سرور</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title">به دنیای EMBERSMP خوش آمدید</h1>
+          <p class="hero-sub">یک ماجراجویی متفاوت در دنیای Minecraft</p>
+          <p class="hero-desc">ساختن، بقا، تجارت و ماجراجویی را در یک دنیای زنده و پر از بازیکن تجربه کنید.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#howto">ورود به سرور</a>
+            <a class="btn btn-ghost" href="#features">مشاهده امکانات</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="status-card" aria-label="وضعیت سرور">
+              <h3>وضعیت سرور</h3>
+              <div class="status-row">
+                <div class="status-icon">
+                  <span class="dot online" aria-hidden="true"></span>
+                  <span class="label">آنلاین</span>
+                </div>
+                <div class="players">
+                  <span class="count">0</span>
+                  <span class="slash">/</span>
+                  <span class="max">500</span>
+                </div>
+              </div>
+              <div class="server-ip">
+                <span class="ip-label">آدرس سرور</span>
+                <code class="ip" id="serverIp">play.embersmp.ir</code>
+                <button class="btn btn-copy" id="copyIp" data-ip="play.embersmp.ir" aria-label="کپی آدرس سرور">کپی IP</button>
+              </div>
+              <small class="muted">نمایش آزمایشی</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <!-- Minecraft-inspired abstract cubes using CSS & SVG -->
+          <div class="cubes" role="img" aria-label="تصویر الهام‌گرفته از Minecraft">
+            <div class="cube c1"></div>
+            <div class="cube c2"></div>
+            <div class="cube c3"></div>
+            <div class="cube c4"></div>
+            <div class="particles-mini"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section glass">
+      <div class="container section-grid">
+        <div class="about-text">
+          <h2>درباره EMBERSMP</h2>
+          <p>EMBERSMP یک سرور Survival Multiplayer با تمرکز بر تجربهٔ واقعی، اقتصاد فعال و جامعهٔ دوستانه است. با محیطی گرم و پرانرژی، ما فضایی امن و حرفه‌ای برای بازیکنان فراهم کرده‌ایم تا جهان خود را بسازند و ماجراجویی کنند.</p>
+          <ul class="about-list">
+            <li>دنیای بزرگ و نقشهٔ متنوع</li>
+            <li>رویدادهای متنوع و جوایز</li>
+            <li>سیستم اقتصاد و بازار</li>
+          </ul>
+        </div>
+
+        <div class="about-side">
+          <div class="card glass small">
+            <h3>آمار</h3>
+            <div class="stats-grid">
+              <div class="stat" data-target="500"><strong>0</strong><span>ظرفیت سرور</span></div>
+              <div class="stat" data-target="24"><strong>0</strong><span>فعال (ساعت)</span></div>
+              <div class="stat" data-target="1.21"><strong>0</strong><span>نسخه</span></div>
+              <div class="stat" data-target="∞"><strong>∞</strong><span>ماجراجویی</span></div>
+            </div>
+            <small class="muted">آمار نمایشی</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="section-title">چرا EMBERSMP؟</h2>
+        <p class="section-sub">تجربه‌ای منحصر به فرد برای دوست‌داران Minecraft</p>
+
+        <div class="features-grid">
+          <article class="feature card" tabindex="0">
+            <div class="icon">⛏️</div>
+            <h3>بقا</h3>
+            <p>یک تجربه Survival واقعی و جذاب.</p>
+          </article>
+
+          <article class="feature card" tabindex="0">
+            <div class="icon">💰</div>
+            <h3>اقتصاد</h3>
+            <p>سیستم اقتصادی و تجارت بین بازیکنان.</p>
+          </article>
+
+          <article class="feature card" tabindex="0">
+            <div class="icon">🤝</div>
+            <h3>دوستان</h3>
+            <p>با دوستان خود بازی کنید و تیم بسازید.</p>
+          </article>
+
+          <article class="feature card" tabindex="0">
+            <div class="icon">🎉</div>
+            <h3>رویدادها</h3>
+            <p>رویدادهای مختلف و سرگرم‌کننده.</p>
+          </article>
+
+          <article class="feature card" tabindex="0">
+            <div class="icon">🗺️</div>
+            <h3>نقشه بزرگ</h3>
+            <p>دنیایی وسیع برای کشف کردن.</p>
+          </article>
+
+          <article class="feature card" tabindex="0">
+            <div class="icon">🧑‍🤝‍🧑</div>
+            <h3>جامعه فعال</h3>
+            <p>جامعه‌ای دوستانه و فعال.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to join -->
+    <section id="howto" class="section glass">
+      <div class="container steps">
+        <h2>چطور وارد EMBERSMP شویم؟</h2>
+        <div class="steps-grid">
+          <div class="step card">
+            <div class="num">01</div>
+            <h4>Minecraft را باز کنید</h4>
+            <p>نسخهٔ بازی را اجرا کنید.</p>
+          </div>
+          <div class="step card">
+            <div class="num">02</div>
+            <h4>نسخه مناسب را انتخاب کنید</h4>
+            <p>نسخهٔ پیشنهادی: 1.21+</p>
+          </div>
+          <div class="step card">
+            <div class="num">03</div>
+            <h4>آدرس زیر را وارد کنید</h4>
+            <p><code id="joinIp">play.embersmp.ir</code></p>
+            <button class="btn btn-primary btn-large" id="copyJoin" data-ip="play.embersmp.ir">کپی آدرس</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Game modes -->
+    <section id="modes" class="section">
+      <div class="container">
+        <h2 class="section-title">مودهای بازی</h2>
+        <div class="modes-grid">
+          <div class="mode card">
+            <div class="mode-visual v1"></div>
+            <h3>Survival SMP</h3>
+            <p>بقا، ساخت‌وساز و ماجراجویی.</p>
+          </div>
+          <div class="mode card">
+            <div class="mode-visual v2"></div>
+            <h3>Economy</h3>
+            <p>خرید، فروش و تجارت.</p>
+          </div>
+          <div class="mode card">
+            <div class="mode-visual v3"></div>
+            <h3>Events</h3>
+            <p>رویدادهای ویژه و سرگرم‌کننده.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section id="news" class="section glass">
+      <div class="container">
+        <h2>آخرین اخبار</h2>
+        <div class="news-grid">
+          <article class="news card">
+            <div class="meta"><time datetime="2026-06-01">۰۱ ژوئن ۲۰۲۶</time><span class="cat">اعلان</span></div>
+            <h3>افتتاح رسمی EMBERSMP</h3>
+            <p>سرور EMBERSMP رسماً آماده پذیرش بازیکنان شد.</p>
+            <a href="#" class="readmore">ادامه مطلب →</a>
+          </article>
+
+          <article class="news card">
+            <div class="meta"><time datetime="2026-07-15">۱۵ ژوئیه ۲۰۲۶</time><span class="cat">رویداد</span></div>
+            <h3>رویداد تابستانی</h3>
+            <p>یک رویداد ویژه با جوایز جذاب.</p>
+            <a href="#" class="readmore">ادامه مطلب →</a>
+          </article>
+
+          <article class="news card">
+            <div class="meta"><time datetime="2026-08-01">۰۱ اوت ۲۰۲۶</time><span class="cat">بروزرسانی</span></div>
+            <h3>بروزرسانی جدید</h3>
+            <p>ویژگی‌های جدید به سرور اضافه شدند.</p>
+            <a href="#" class="readmore">ادامه مطلب →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 class="section-title">گالری</h2>
+        <p class="section-sub">نمونه‌ای از مناظر و ساخت‌ها</p>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item" tabindex="0">
+            <img src="assets/images/gallery1.svg" alt="نمای شماره ۱" data-full="assets/images/gallery1.svg">
+            <figcaption>ساخت زیبا در EMBERSMP</figcaption>
+          </figure>
+          <figure class="gallery-item" tabindex="0">
+            <img src="assets/images/gallery2.svg" alt="نمای شماره ۲" data-full="assets/images/gallery2.svg">
+            <figcaption>منظرهٔ طلوع</figcaption>
+          </figure>
+          <figure class="gallery-item" tabindex="0">
+            <img src="assets/images/gallery3.svg" alt="نمای شماره ۳" data-full="assets/images/gallery3.svg">
+            <figcaption>قلعهٔ بازیکنان</figcaption>
+          </figure>
+          <figure class="gallery-item" tabindex="0">
+            <img src="assets/images/gallery4.svg" alt="نمای شماره ۴" data-full="assets/images/gallery4.svg">
+            <figcaption>بازار اقتصادی</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="نمایش تصویر">
+        <button class="lb-close" id="lbClose" aria-label="بستن">✕</button>
+        <img src="" alt="" id="lbImage">
+        <div class="lb-caption" id="lbCaption"></div>
+      </div>
+    </section>
+
+    <!-- Rules -->
+    <section id="rules" class="section glass">
+      <div class="container">
+        <h2>قوانین</h2>
+        <ol class="rules-list">
+          <li><strong>احترام</strong> به بازیکنان الزامی است.</li>
+          <li><strong>چیت</strong> و استفاده از نرم‌افزارهای مخرب ممنوع است.</li>
+          <li><strong>خرابکاری</strong> عمدی در سرور ممنوع است.</li>
+          <li><strong>سوءاستفاده از باگ</strong> ممنوع است.</li>
+          <li><strong>قوانین عمومی</strong> سرور را رعایت کنید.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <h2>سوالات متداول</h2>
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <button class="acc-trigger" aria-expanded="false">چگونه وارد سرور شوم؟</button>
+            <div class="acc-panel">Minecraft را باز کنید، نسخهٔ مناسب را انتخاب کرده و آدرس <code>play.embersmp.ir</code> را وارد کنید.</div>
+          </div>
+          <div class="accordion-item">
+            <button class="acc-trigger" aria-expanded="false">سرور چه نسخه‌ای است؟</button>
+            <div class="acc-panel">نسخهٔ پیشنهادی: 1.21+</div>
+          </div>
+          <div class="accordion-item">
+            <button class="acc-trigger" aria-expanded="false">آیا سرور رایگان است؟</button>
+            <div class="acc-panel">بله، ورود و بازی به‌صورت پایه رایگان است.</div>
+          </div>
+          <div class="accordion-item">
+            <button class="acc-trigger" aria-expanded="false">آیا می‌توانم با دوستانم بازی کنم؟</button>
+            <div class="acc-panel">بله، تیم‌سازی و بازی با دوستان کاملاً پشتیبانی می‌شود.</div>
+          </div>
+          <div class="accordion-item">
+            <button class="acc-trigger" aria-expanded="false">آدرس سرور چیست؟</button>
+            <div class="acc-panel">آدرس سرور: <code>play.embersmp.ir</code></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta">
+      <div class="container cta-inner glass">
+        <h2>آماده‌ای وارد EMBERSMP بشی؟</h2>
+        <p class="muted">ماجراجویی تو از همین‌جا شروع میشه.</p>
+        <div>
+          <a class="btn btn-cta" href="#howto">ورود به سرور</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-emoji">🔥</span> EMBERSMP</div>
+        <p>یک دنیای جدید برای ساختن، بقا و ماجراجویی.</p>
+      </div>
+
+      <nav class="footer-links" aria-label="لینک‌های سایت">
+        <a href="#hero">خانه</a>
+        <a href="#features">امکانات</a>
+        <a href="#rules">قوانین</a>
+        <a href="#news">اخبار</a>
+        <a href="#gallery">گالری</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="socials" aria-label="شبکه‌های اجتماعی">
+        <a href="#" class="social" aria-label="Discord">
+          <img src="assets/icons/discord.svg" alt="Discord">
+        </a>
+        <a href="#" class="social" aria-label="Telegram">
+          <img src="assets/icons/telegram.svg" alt="Telegram">
+        </a>
+        <a href="#" class="social" aria-label="Instagram">
+          <img src="assets/icons/instagram.svg" alt="Instagram">
+        </a>
+        <a href="#" class="social" aria-label="YouTube">
+          <img src="assets/icons/youtube.svg" alt="YouTube">
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <small>© 2026 EMBERSMP — تمامی حقوق محفوظ است.</small>
+    </div>
+  </footer>
+
+  <!-- Toasts -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
